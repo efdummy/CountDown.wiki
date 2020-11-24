@@ -11,6 +11,7 @@ It also display the number of seconds of the exeeding time.
 * When the count down is over, the backgroung of the Windows becomes red
 
 ## Technical details
-C# XAML
-MVVM
-Visual Studio 2019
+* C#
+* XAML
+* MVVM
+* Visual Studio 2019
