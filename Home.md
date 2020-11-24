@@ -10,6 +10,10 @@ It also display the number of seconds of the exeeding time.
 * By default (if the shape of exe filename is not <integer>.exe), the count down will be of 10 seconds
 * When the count down is over, the backgroung of the Windows becomes red
 
+## Hints
+Build the exe and then copy it multiple times with the following names in the same folder:
+60.exe (1 mn) 180.exe (3 mn) 300.exe (5 mn) 600.exe (10 mn) 1800.exe (30 mn) 3600.exe (1 hour) etc.
+
 ## Technical details
 * C#
 * XAML
